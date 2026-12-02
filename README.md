@@ -41,9 +41,22 @@ Organize seu README focando em ser objetivo, com evidências de resultados e cit
 │   └── aula-07-defesas-llm.ipynb
 ├── images/ (colocar aqui as imagens usadas no README)
 │   └── ...
-└── outros/
-    └── ...
+└── outros/ (material completo de todas as aulas)
+    ├── Aula01/ (registro do fórum)
+    ├── Aula02/ (notebook, CSVs de prompts e resultados de jailbreak, base SQLite)
+    ├── Aula03/ (notebook ASVspoof, metadados e features de áudio)
+    ├── Aula04/ (notebook nanoGCG)
+    ├── Aula05/ (notebook PAIR, dataset de comportamentos nocivos, resultados e relatório)
+    └── Aula07/ (notebooks de defesas e planilha de avaliação dos ataques)
 ```
+
+A pasta `outros/` reúne **todo o material produzido em cada aula**, organizado em subpastas por aula (`AulaXX/`). Além dos notebooks, ela contém os arquivos de apoio usados e gerados nos experimentos, por exemplo:
+
+- **Datasets de entrada:** CSVs com prompts e comportamentos usados nos ataques (ex.: `harmful_behaviors_custom.csv`, `jailbreak_prompts.csv`) e metadados de datasets (ex.: ASVspoof).
+- **Resultados gerados:** CSVs, bases SQLite e planilhas com as saídas dos experimentos (ex.: `resultados_pair_30.csv`, `resultados_jailbreak.sqlite`).
+- **Relatórios e anotações:** arquivos Markdown com resumos dos resultados e registros da aula (ex.: `relatorio_pair.md`, `forum.md`).
+
+A pasta `notebooks/` guarda as versões dos notebooks citadas neste README. Já `outros/` serve como registro completo, para reproduzir e consultar cada experimento.
 
 ## Disclaimer de Uso Ético
 
